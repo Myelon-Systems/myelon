@@ -80,13 +80,12 @@ Common tweaks:
 
 These are still placeholders in `index.html`:
 
-- [ ] Contact email: `hello@myelon.example`, in two places
 - [ ] X link: currently `https://x.com/`
 - [ ] LinkedIn link: currently `https://www.linkedin.com/`
-- [ ] `<base href="/">` in `404.html`: keep `/` for a custom domain or myelon-systems.github.io; use `/repo-name/` for a project site
-- [ ] Domain in the link-preview tags (`og:url`, `og:image`, `twitter:image`): currently `https://myelon.example`
 
 The GitHub link already points to https://github.com/Myelon-Systems.
+
+The site is set up for **https://myelon-systems.github.io/** (repo `Myelon-Systems.github.io`). If that changes, update `canonical`, `og:url`, `og:image` and `twitter:image` in `index.html`, and `<base href>` in `404.html` (`/repo-name/` for a project site).
 
 ## Deploying
 
