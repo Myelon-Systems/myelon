@@ -80,7 +80,6 @@ Common tweaks:
 
 These are still placeholders in `index.html`:
 
-- [ ] X link: currently `https://x.com/`
 - [ ] LinkedIn link: currently `https://www.linkedin.com/`
 
 The GitHub link already points to https://github.com/Myelon-Systems.
