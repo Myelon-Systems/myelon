@@ -85,7 +85,7 @@ These are still placeholders in `index.html`:
 
 The GitHub link already points to https://github.com/Myelon-Systems.
 
-The site is set up for **https://myelon-systems.github.io/** (repo `Myelon-Systems.github.io`). If that changes, update `canonical`, `og:url`, `og:image` and `twitter:image` in `index.html`, and `<base href>` in `404.html` (`/repo-name/` for a project site).
+The site is set up for **https://myelon-systems.github.io/myelon/** (repo `myelon` under the Myelon-Systems organisation). If that changes, update `canonical`, `og:url`, `og:image` and `twitter:image` in `index.html`, and `<base href>` in `404.html` (`/` for a custom domain).
 
 ## Deploying
 
