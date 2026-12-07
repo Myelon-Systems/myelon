@@ -17,6 +17,7 @@ Then open http://localhost:8080.
 
 ```
 index.html              The page
+404.html                "Page not found", served by GitHub Pages for any missing address
 css/styles.css          All styles (tokens at the top, then sections, then breakpoints)
 js/
   main.js               Entry point: starts the hero and the tiles
@@ -82,10 +83,11 @@ These are still placeholders in `index.html`:
 - [ ] Contact email: `hello@myelon.example`, in two places
 - [ ] X link: currently `https://x.com/`
 - [ ] LinkedIn link: currently `https://www.linkedin.com/`
+- [ ] `<base href="/">` in `404.html`: keep `/` for a custom domain or myelon-systems.github.io; use `/repo-name/` for a project site
 - [ ] Domain in the link-preview tags (`og:url`, `og:image`, `twitter:image`): currently `https://myelon.example`
 
 The GitHub link already points to https://github.com/Myelon-Systems.
 
 ## Deploying
 
-Upload `index.html`, `css/`, `js/` and `assets/` to any static host, such as GitHub Pages, Netlify, Cloudflare Pages or Vercel. `brand/`, `ref/` and this README don't need to be published.
+Upload `index.html`, `404.html`, `css/`, `js/` and `assets/` to any static host, such as GitHub Pages, Netlify, Cloudflare Pages or Vercel. `brand/`, `ref/` and this README don't need to be published.

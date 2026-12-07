@@ -148,6 +148,16 @@ html:not(.js) #mind {
   opacity: 1;
   background: url("../assets/form.jpg") center / contain no-repeat;
 }
+/* 404 page: the same still, placed where the live form sits */
+.lost__form::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -10%;
+  width: 110%;
+  height: 96%;
+  background: url("../assets/form.jpg") center / contain no-repeat;
+}
 
 
 /* ---------- the three parts ---------- */
@@ -241,7 +251,7 @@ html:not(.js) #mind {
     height: min(85vw, 54svh);
     margin: 0 calc(var(--pad) * -1);
   }
-  #mind { top: 0; left: 0; width: 100%; height: 100%; }
+  #mind, .lost__form::before { top: 0; left: 0; width: 100%; height: 100%; }
   .top__links { gap: 2px; }
   .top__links .top__mail { margin-right: 8px; }
   .hero__text { padding: 12px 0 40px; }
